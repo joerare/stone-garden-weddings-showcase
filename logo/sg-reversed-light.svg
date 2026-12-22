@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="Stone Garden Wedding Venue and Flower Farm">
+  <g fill="none" stroke="#E6DFD1" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left botanical vine -->
+    <path d="M 218 76 C 176 76, 146 66, 98 78 C 72 84, 52 72, 34 62"/>
+    <path d="M 164 73 C 154 54, 134 52, 128 66 C 142 74, 154 74, 164 73 Z" fill="#E6DFD1" fill-opacity="0.12"/>
+    <path d="M 134 74 C 122 92, 102 92, 98 78 C 110 72, 124 72, 134 74 Z" fill="#E6DFD1" fill-opacity="0.12"/>
+    <path d="M 88 77 C 78 58, 60 56, 56 70 C 68 76, 78 78, 88 77 Z" fill="#E6DFD1" fill-opacity="0.12"/>
+    <path d="M 52 70 C 42 52, 26 52, 22 64 C 32 70, 42 71, 52 70 Z" fill="#E6DFD1" fill-opacity="0.12"/>
+    <!-- Right botanical vine -->
+    <path d="M 342 76 C 384 76, 414 66, 462 78 C 488 84, 508 72, 526 62"/>
+    <path d="M 396 73 C 406 54, 426 52, 432 66 C 418 74, 406 74, 396 73 Z" fill="#E6DFD1" fill-opacity="0.12"/>
+    <path d="M 426 74 C 438 92, 458 92, 462 78 C 450 72, 436 72, 426 74 Z" fill="#E6DFD1" fill-opacity="0.12"/>
+    <path d="M 472 77 C 482 58, 500 56, 504 70 C 492 76, 482 78, 472 77 Z" fill="#E6DFD1" fill-opacity="0.12"/>
+    <path d="M 508 70 C 518 52, 534 52, 538 64 C 528 70, 518 71, 508 70 Z" fill="#E6DFD1" fill-opacity="0.12"/>
+  </g>
+  <!-- Architectural SG Monogram Crest -->
+  <circle cx="280" cy="74" r="46" fill="none" stroke="#C9B08A" stroke-width="1.4" stroke-opacity="0.7"/>
+  <text x="280" y="90" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="500" letter-spacing="4" fill="#FAF7F0">SG</text>
+  <!-- Wordmark -->
+  <text x="280" y="158" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="500" letter-spacing="7" fill="#FAF7F0">STONE GARDEN</text>
+  <!-- Descriptor -->
+  <text x="280" y="190" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="4.2" fill="#D0DACF">WEDDING VENUE  &#183;  FLOWER FARM  &#183;  WESTMORELAND, NH</text>
+</svg>

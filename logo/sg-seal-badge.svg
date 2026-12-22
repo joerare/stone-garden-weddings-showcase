@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Stone Garden Botanical Seal">
+  <circle cx="110" cy="110" r="100" fill="#1E2B26"/>
+  <circle cx="110" cy="110" r="90" fill="none" stroke="#C9B08A" stroke-width="1.3" stroke-opacity="0.75"/>
+  <circle cx="110" cy="110" r="64" fill="none" stroke="#E6DFD1" stroke-width="0.9" stroke-opacity="0.35"/>
+  <path id="topArc" d="M 38,110 A 72,72 0 1,1 182,110" fill="none"/>
+  <path id="botArc" d="M 182,110 A 72,72 0 1,1 38,110" fill="none"/>
+  <text font-family="'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.6" fill="#E6DFD1">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">STONE GARDEN WEDDINGS</textPath>
+  </text>
+  <text font-family="'Helvetica Neue', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="3.2" fill="#C9B08A">
+    <textPath href="#botArc" startOffset="50%" text-anchor="middle">WESTMORELAND, NH</textPath>
+  </text>
+  <text x="110" y="125" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="500" letter-spacing="3" fill="#FAF7F0">SG</text>
+</svg>

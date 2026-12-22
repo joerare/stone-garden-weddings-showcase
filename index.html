@@ -1,0 +1,1502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stone Garden Weddings: Brand Style System, Website Mockup &amp; Growth Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --pine: #1E2B26;
+      --pine-deep: #141E1A;
+      --moss: #385247;
+      --linen: #F7F4EE;
+      --alabaster: #FCFBF8;
+      --stone: #EAE4D9;
+      --mist: #DCE5E1;
+      --brass: #8C6B4A;
+      --brass-light: #C9B08A;
+      --ink: #222925;
+      --muted: #53615A;
+      --line: rgba(30, 43, 38, 0.14);
+      --line-strong: rgba(30, 43, 38, 0.28);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--linen);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+    h1, h2, h3, h4, .serif {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+    }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+
+    /* Top Deck Navigation */
+    .deck-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(252, 251, 248, 0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line-strong);
+    }
+    .deck-nav-inner {
+      max-width: 1420px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .deck-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .deck-brand img { height: 34px; width: auto; }
+    .slide-tabs {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .slide-tabs::-webkit-scrollbar { display: none; }
+    .slide-tab {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      padding: 7px 11px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .slide-tab:hover { color: var(--pine); background: var(--stone); }
+    .slide-tab.active {
+      background: var(--pine);
+      color: #FAF7F0;
+      border-color: var(--pine);
+    }
+    .slide-tab .num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      opacity: 0.72;
+      margin-right: 5px;
+    }
+
+    /* Slides */
+    .deck-main {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 36px 24px 80px;
+    }
+    .slide { display: none; }
+    .slide.active { display: block; animation: fadeIn 0.22s ease; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .slide-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+    .slide-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brass);
+      margin-bottom: 8px;
+    }
+    .slide-header h1, .slide-header h2 {
+      font-size: clamp(30px, 3.2vw, 44px);
+      line-height: 1.12;
+      color: var(--pine);
+    }
+    .slide-sub {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 520px;
+    }
+
+    /* Cover Slide */
+    .cover-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: 36px;
+      background: var(--alabaster);
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      overflow: hidden;
+      margin-bottom: 28px;
+    }
+    .cover-left {
+      padding: 44px 42px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .cover-logo {
+      max-width: 280px;
+      margin-bottom: 24px;
+    }
+    .cover-left h1 {
+      font-size: clamp(34px, 3.6vw, 50px);
+      line-height: 1.08;
+      color: var(--pine);
+      margin-bottom: 16px;
+    }
+    .cover-left p {
+      font-size: 16px;
+      color: var(--muted);
+      margin-bottom: 26px;
+    }
+    .cover-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 14px;
+    }
+    .cover-meta strong { display: block; color: var(--pine); font-size: 15px; }
+    .cover-right {
+      min-height: 440px;
+      background: var(--stone);
+    }
+    .cover-right img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .jump-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .jump-card {
+      text-align: left;
+      background: var(--alabaster);
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      padding: 20px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.15s ease, background 0.15s ease;
+    }
+    .jump-card:hover {
+      border-color: var(--pine);
+      background: #FFFFFF;
+      transform: translateY(-2px);
+    }
+    .jump-card .jnum {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--brass);
+      margin-bottom: 6px;
+    }
+    .jump-card h3 {
+      font-size: 20px;
+      color: var(--pine);
+      margin-bottom: 6px;
+    }
+    .jump-card p {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* Editorial Panels & Grids */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+
+    .panel {
+      background: var(--alabaster);
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      padding: 28px;
+    }
+    .panel.dark {
+      background: var(--pine);
+      color: #F4F0E7;
+      border-color: var(--pine);
+    }
+    .panel.tint {
+      background: var(--stone);
+    }
+    .panel h3 {
+      font-size: 24px;
+      color: var(--pine);
+      margin-bottom: 10px;
+    }
+    .panel.dark h3 { color: #FAF7F0; }
+    .panel p { font-size: 15px; color: var(--muted); }
+    .panel.dark p { color: #D2DCD7; }
+
+    .clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .clean-list li {
+      font-size: 15px;
+      padding-left: 18px;
+      position: relative;
+    }
+    .clean-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--brass);
+    }
+
+    /* Palette Swatches */
+    .swatch-card {
+      background: var(--alabaster);
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .swatch-color {
+      height: 112px;
+      padding: 14px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+    .swatch-hex {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 3px;
+      background: rgba(255,255,255,0.88);
+      color: var(--pine);
+    }
+    .swatch-body { padding: 18px; }
+    .swatch-body h4 { font-size: 20px; color: var(--pine); margin-bottom: 4px; }
+    .swatch-role { font-size: 14px; font-weight: 600; color: var(--brass); margin-bottom: 6px; }
+    .swatch-body p { font-size: 14px; color: var(--muted); }
+
+    .ratio-bar {
+      display: flex;
+      height: 22px;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid var(--line-strong);
+      margin: 18px 0 12px;
+    }
+
+    /* Logo Showcase */
+    .logo-tile {
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--alabaster);
+    }
+    .logo-stage {
+      height: 190px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .logo-stage.light { background: var(--alabaster); }
+    .logo-stage.linen { background: var(--linen); }
+    .logo-stage.dark { background: var(--pine); }
+    .logo-stage.black { background: #0C0E0D; }
+    .logo-stage img { max-height: 136px; width: auto; }
+    .logo-caption {
+      padding: 16px 20px;
+      border-top: 1px solid var(--line);
+      background: var(--alabaster);
+    }
+    .logo-caption h4 { font-size: 18px; color: var(--pine); margin-bottom: 4px; }
+    .logo-caption p { font-size: 14px; color: var(--muted); }
+
+    /* Website Preview Toolbar & Iframe (Slide 04) */
+    .preview-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 18px;
+      background: var(--pine);
+      color: #FAF7F0;
+      border-radius: 6px 6px 0 0;
+    }
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .tb-btn {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 4px;
+      border: 1px solid rgba(250, 247, 240, 0.28);
+      background: rgba(250, 247, 240, 0.08);
+      color: #FAF7F0;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .tb-btn:hover { background: rgba(250, 247, 240, 0.18); }
+    .tb-btn.active {
+      background: #FAF7F0;
+      color: var(--pine);
+      border-color: #FAF7F0;
+    }
+    .preview-stage {
+      background: #D8D2C6;
+      border: 1px solid var(--line-strong);
+      border-top: none;
+      border-radius: 0 0 6px 6px;
+      padding: 18px;
+      display: flex;
+      justify-content: center;
+    }
+    .preview-frame {
+      width: 100%;
+      height: 760px;
+      border: 1px solid rgba(20, 30, 26, 0.22);
+      border-radius: 4px;
+      background: #FFFFFF;
+      transition: width 0.25s ease;
+    }
+    .preview-frame.mobile {
+      width: 390px;
+      height: 780px;
+      border-radius: 24px;
+      border: 8px solid #1E2B26;
+      box-shadow: 0 20px 50px rgba(20, 30, 26, 0.22);
+    }
+
+    /* Fullscreen Overlay */
+    .fs-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: #141E1A;
+      flex-direction: column;
+    }
+    .fs-overlay.open { display: flex; }
+    .fs-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 24px;
+      background: var(--pine);
+      color: #FAF7F0;
+      border-bottom: 1px solid rgba(250, 247, 240, 0.18);
+      flex-shrink: 0;
+    }
+    .fs-body {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      background: #232E29;
+      padding: 0;
+      overflow: hidden;
+    }
+    .fs-body.mobile-pad { padding: 18px; }
+    .fs-frame {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: #FFFFFF;
+    }
+    .fs-frame.mobile {
+      width: 390px;
+      max-width: 100%;
+      border-radius: 24px;
+      border: 8px solid #0E1512;
+    }
+
+    /* Social Profile Mockups (Slide 05) */
+    .social-mock {
+      background: #FFFFFF;
+      border: 1px solid var(--line-strong);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .sm-top {
+      padding: 12px 18px;
+      background: var(--pine);
+      color: #FAF7F0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .ig-head {
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .sm-avatar {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--brass);
+      flex-shrink: 0;
+      background: var(--pine);
+    }
+    .sm-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .ig-stats {
+      display: flex;
+      gap: 16px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .ig-stats strong { display: block; font-size: 16px; color: var(--pine); }
+    .ig-bio {
+      padding: 0 20px 16px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--ink);
+    }
+    .ig-bio .handle { font-weight: 700; font-size: 15px; color: var(--pine); margin-bottom: 4px; }
+    .ig-bio .link { color: var(--moss); font-weight: 700; margin-top: 6px; display: block; }
+    .ig-actions {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      padding: 0 20px 16px;
+    }
+    .ig-btn {
+      text-align: center;
+      padding: 8px 10px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      background: var(--pine);
+      color: #FAF7F0;
+    }
+    .ig-btn.sec {
+      background: var(--stone);
+      color: var(--pine);
+    }
+    .ig-highlights {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 0 20px 16px;
+    }
+    .ig-hl {
+      text-align: center;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .ig-hl-ring {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: 2px solid var(--brass);
+      padding: 2px;
+      margin: 0 auto 4px;
+      overflow: hidden;
+    }
+    .ig-hl-ring img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+    .ig-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      margin-top: auto;
+    }
+    .ig-grid img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+
+    .fb-cover {
+      height: 150px;
+      overflow: hidden;
+      position: relative;
+      background: var(--pine);
+    }
+    .fb-cover img { width: 100%; height: 100%; object-fit: cover; }
+    .fb-head {
+      padding: 16px 20px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .fb-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .fb-cta-bar {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .fb-post {
+      padding: 16px 20px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .fb-post-img {
+      margin-top: 10px;
+      border-radius: 6px;
+      overflow: hidden;
+      aspect-ratio: 3 / 2;
+    }
+    .fb-post-img img { width: 100%; height: 100%; object-fit: cover; }
+
+    .pin-boards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      padding: 0 20px 20px;
+    }
+    .pin-board img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+    .pin-board strong { display: block; font-size: 14px; color: var(--pine); }
+    .pin-board span { font-size: 13px; color: var(--muted); }
+
+    /* Tables & Code */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      background: var(--alabaster);
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .data-table th, .data-table td {
+      text-align: left;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    .data-table th {
+      background: var(--stone);
+      color: var(--pine);
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .code-block {
+      background: var(--pine-deep);
+      color: #DCE5E1;
+      padding: 20px;
+      border-radius: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      line-height: 1.55;
+      overflow-x: auto;
+      white-space: pre;
+    }
+
+    /* Footer Slide Controls */
+    .deck-footer {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 0 24px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .nav-btn {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 4px;
+      border: 1px solid var(--line-strong);
+      background: var(--alabaster);
+      color: var(--pine);
+      cursor: pointer;
+    }
+    .nav-btn:hover { background: var(--stone); }
+    .nav-btn.primary {
+      background: var(--pine);
+      color: #FAF7F0;
+      border-color: var(--pine);
+    }
+    .nav-btn.primary:hover { background: var(--moss); }
+
+    @media (max-width: 1024px) {
+      .cover-hero, .grid-2, .grid-3, .grid-4, .jump-grid { grid-template-columns: 1fr; }
+      .slide-header { flex-direction: column; align-items: flex-start; }
+      .cover-left { padding: 28px 22px; }
+      .cover-right { min-height: 280px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="deck-nav">
+    <div class="deck-nav-inner">
+      <div class="deck-brand" onclick="goSlide(0)" title="Return to Cover">
+        <img src="logo/sg-horizontal-dark.svg" alt="Stone Garden Brand Showcase" />
+      </div>
+      <nav class="slide-tabs" id="slideTabs" aria-label="Showcase Sections">
+        <button type="button" class="slide-tab active" data-slide="0"><span class="num">00</span>Cover</button>
+        <button type="button" class="slide-tab" data-slide="1"><span class="num">01</span>Palette</button>
+        <button type="button" class="slide-tab" data-slide="2"><span class="num">02</span>Logo</button>
+        <button type="button" class="slide-tab" data-slide="3"><span class="num">03</span>Typography</button>
+        <button type="button" class="slide-tab" data-slide="4"><span class="num">04</span>Website</button>
+        <button type="button" class="slide-tab" data-slide="5"><span class="num">05</span>Social</button>
+        <button type="button" class="slide-tab" data-slide="6"><span class="num">06</span>Leads</button>
+        <button type="button" class="slide-tab" data-slide="7"><span class="num">07</span>Execution</button>
+        <button type="button" class="slide-tab" data-slide="8"><span class="num">08</span>SEO/AEO/GEO</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="deck-main">
+    <!-- SLIDE 00: COVER -->
+    <section class="slide active" id="slide-0">
+      <div class="cover-hero">
+        <div class="cover-left">
+          <img src="logo/sg-primary-dark.svg" alt="Stone Garden Wedding Venue and Flower Farm" class="cover-logo" />
+          <h1>Turn Visitors Into Booked Weddings.</h1>
+          <p>
+            A complete brand style system, brochure-first website mockup, lead-tuned social profile kit, Squarespace 7.1 rollout plan, and SEO/AEO/GEO playbook built specifically for Stone Garden Weddings in Westmoreland, New Hampshire.
+          </p>
+          <div class="cover-meta">
+            <div><strong>Location</strong>1054 River Rd, Westmoreland, NH 03467</div>
+            <div><strong>Capacity &amp; Setting</strong>Up to 200 Guests · Connecticut River</div>
+            <div><strong>Current Platform</strong>Squarespace 7.1 + WBS Forms</div>
+            <div><strong>Primary Conversion Goal</strong>Wedding Brochure Leads → Booked Weddings</div>
+          </div>
+        </div>
+        <div class="cover-right">
+          <img src="photos/01-garden-tent-exterior.jpg" alt="Stone Garden black-framed glass Garden Tent on the riverfront lawn" />
+        </div>
+      </div>
+
+      <div class="jump-grid">
+        <button type="button" class="jump-card" onclick="goSlide(1)">
+          <div class="jnum">01 / PALETTE</div>
+          <h3>Riverfront Color System</h3>
+          <p>Deep River Pine, Riverstone Linen, Harvest Brass, and WCAG contrast ratios.</p>
+        </button>
+        <button type="button" class="jump-card" onclick="goSlide(2)">
+          <div class="jnum">02 / LOGO</div>
+          <h3>Vector Logo Lockups</h3>
+          <p>Replacing the legacy PNG with 5 crisp SVG marks while preserving the SG vine heritage.</p>
+        </button>
+        <button type="button" class="jump-card" onclick="goSlide(3)">
+          <div class="jnum">03 / TYPOGRAPHY</div>
+          <h3>Editorial Type &amp; Voice</h3>
+          <p>Fraunces + Plus Jakarta Sans hierarchy with zero script fonts and clear brand pillars.</p>
+        </button>
+        <button type="button" class="jump-card" onclick="goSlide(4)">
+          <div class="jnum">04 / WEBSITE</div>
+          <h3>Live Website Mockup</h3>
+          <p>Interactive Desktop, Mobile, and Full Screen preview engineered for brochure leads.</p>
+        </button>
+        <button type="button" class="jump-card" onclick="goSlide(5)">
+          <div class="jnum">05 / SOCIAL</div>
+          <h3>Lead-Tuned Profiles</h3>
+          <p>Visual mockups for Instagram, Facebook, and Pinterest tuned to drive brochure requests.</p>
+        </button>
+        <button type="button" class="jump-card" onclick="goSlide(6)">
+          <div class="jnum">06 / LEADS</div>
+          <h3>Brochure Architecture</h3>
+          <p>Required phone field, zero public pricing leaks, zero outbound exits, intact sales flow.</p>
+        </button>
+        <button type="button" class="jump-card" onclick="goSlide(7)">
+          <div class="jnum">07 / EXECUTION</div>
+          <h3>Squarespace 7.1 Plan</h3>
+          <p>4-phase launch plan fixing live site errors and deploying the new funnel cleanly.</p>
+        </button>
+        <button type="button" class="jump-card" onclick="goSlide(8)">
+          <div class="jnum">08 / SEO · AEO · GEO</div>
+          <h3>Search &amp; AI Visibility</h3>
+          <p>Southern NH wedding keywords, EventVenue schema, AI answer readiness, and PVR roadmap.</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- SLIDE 01: PALETTE -->
+    <section class="slide" id="slide-1">
+      <div class="slide-header">
+        <div>
+          <div class="slide-kicker">01 / Brand Color System</div>
+          <h2>Organic New England Riverfront &amp; Glasshouse Palette.</h2>
+        </div>
+        <p class="slide-sub">
+          Pulled directly from Stone Garden's black-framed glass Garden Tent, Connecticut River pines, sunlit granite stone, and warm wood reception tables.
+        </p>
+      </div>
+
+      <div class="grid-4" style="margin-bottom: 24px;">
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#1E2B26;"><span class="swatch-hex">#1E2B26</span></div>
+          <div class="swatch-body">
+            <h4>Deep River Pine</h4>
+            <div class="swatch-role">Primary Dark · 15.2:1 on Linen</div>
+            <p>Primary headings, brochure CTA buttons, dark editorial service bands, and navigation anchors.</p>
+          </div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#385247;"><span class="swatch-hex">#385247</span></div>
+          <div class="swatch-body">
+            <h4>Moss Slate</h4>
+            <div class="swatch-role">Botanical Accent · 8.1:1 on White</div>
+            <p>Interactive hover states, form focus rings, active highlights, and botanical icon accents.</p>
+          </div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#F7F4EE; border-bottom:1px solid #EAE4D9;"><span class="swatch-hex">#F7F4EE</span></div>
+          <div class="swatch-body">
+            <h4>Riverstone Linen</h4>
+            <div class="swatch-role">Primary Ground · Warm Neutral</div>
+            <p>Main page canvas. Softens photography and replaces harsh pure white with tactile warmth.</p>
+          </div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#FCFBF8; border-bottom:1px solid #EAE4D9;"><span class="swatch-hex">#FCFBF8</span></div>
+          <div class="swatch-body">
+            <h4>Alabaster Petal</h4>
+            <div class="swatch-role">Elevated Surface · Crisp Contrast</div>
+            <p>Sticky header, brochure lead form card, and clean editorial split panels.</p>
+          </div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#EAE4D9;"><span class="swatch-hex">#EAE4D9</span></div>
+          <div class="swatch-body">
+            <h4>Granite Warmth</h4>
+            <div class="swatch-role">Section Tint · Soft Separation</div>
+            <p>Alternating content bands and gallery CTA strips without heavy drop shadows.</p>
+          </div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#8C6B4A;"><span class="swatch-hex">#8C6B4A</span></div>
+          <div class="swatch-body">
+            <h4>Harvest Brass</h4>
+            <div class="swatch-role">Warm Detail · Eyebrows &amp; Rules</div>
+            <p>Used sparingly for section kickers, crest borders, and golden-hour editorial accents.</p>
+          </div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#DCE5E1;"><span class="swatch-hex">#DCE5E1</span></div>
+          <div class="swatch-body">
+            <h4>Connecticut Mist</h4>
+            <div class="swatch-role">Soft Water Tint · Confirmations</div>
+            <p>Subtle status states, brochure confirmation banners, and calm visual breathing room.</p>
+          </div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#222925;"><span class="swatch-hex">#222925</span></div>
+          <div class="swatch-body">
+            <h4>Charcoal Ink</h4>
+            <div class="swatch-role">Body Copy · 14.1:1 on Linen</div>
+            <p>All 15px to 16px body paragraphs, bullet lists, and FAQ answers for effortless reading.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>60 / 30 / 10 Brand Color Balance</h3>
+        <p>Keep photography as the hero while letting warm neutrals and deep river pine carry the conversion hierarchy.</p>
+        <div class="ratio-bar" aria-label="Color ratio bar">
+          <div style="width:60%; background:#F7F4EE;"></div>
+          <div style="width:15%; background:#EAE4D9;"></div>
+          <div style="width:18%; background:#1E2B26;"></div>
+          <div style="width:7%; background:#8C6B4A;"></div>
+        </div>
+        <div class="grid-3" style="margin-top:14px;">
+          <div><strong>60% Warm Grounds:</strong> Riverstone Linen + Alabaster Petal keep wedding photography crisp and airy.</div>
+          <div><strong>30% Architectural Anchors:</strong> Deep River Pine + Granite Warmth create clear visual rhythm and high-contrast CTA buttons.</div>
+          <div><strong>10% Botanical &amp; Brass Accents:</strong> Moss Slate + Harvest Brass guide the eye to eyebrows, active tabs, and the brochure form.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 02: LOGO -->
+    <section class="slide" id="slide-2">
+      <div class="slide-header">
+        <div>
+          <div class="slide-kicker">02 / Logo Cleanup &amp; Vector Lockups</div>
+          <h2>Preserving the Botanical SG Identity in Crisp Vector Form.</h2>
+        </div>
+        <p class="slide-sub">
+          Stone Garden's live Squarespace header currently serves a raster PNG file named after an Instagram holiday collage. We kept the signature SG monogram and flanking botanical vines while removing rough script strokes and building 5 razor-sharp SVG lockups.
+        </p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom: 24px;">
+        <div class="logo-tile">
+          <div class="logo-stage black">
+            <img src="logo/original-logo.png" alt="Current legacy PNG logo from stonegardenweddings.com" />
+          </div>
+          <div class="logo-caption">
+            <h4>Current Live PNG (Before)</h4>
+            <p>White-only raster PNG on black background. Cannot scale cleanly onto light headers, menus, or print brochures.</p>
+          </div>
+        </div>
+        <div class="logo-tile">
+          <div class="logo-stage light">
+            <img src="logo/sg-primary-dark.svg" alt="Stone Garden Primary Dark SVG Logo" />
+          </div>
+          <div class="logo-caption">
+            <h4>Primary Dark Lockup (SVG)</h4>
+            <p>Refined serif SG monogram inside a Harvest Brass ring, flanked by botanical vines, for covers, brochures, and signage.</p>
+          </div>
+        </div>
+        <div class="logo-tile">
+          <div class="logo-stage dark">
+            <img src="logo/sg-reversed-light.svg" alt="Stone Garden Reversed Light SVG Logo" />
+          </div>
+          <div class="logo-caption">
+            <h4>Reversed Light Lockup (SVG)</h4>
+            <p>For Deep River Pine footers, evening event menus, dark overlays, and social cover banners.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="logo-tile">
+          <div class="logo-stage linen">
+            <img src="logo/sg-horizontal-dark.svg" alt="Stone Garden Horizontal Header SVG Logo" />
+          </div>
+          <div class="logo-caption">
+            <h4>Horizontal Nav Lockup (Light Ground)</h4>
+            <p>Compact 44px height lockup built specifically for the sticky website navigation bar on desktop and mobile.</p>
+          </div>
+        </div>
+        <div class="logo-tile">
+          <div class="logo-stage dark">
+            <img src="logo/sg-horizontal-light.svg" alt="Stone Garden Horizontal Footer SVG Logo" />
+          </div>
+          <div class="logo-caption">
+            <h4>Horizontal Nav Lockup (Dark Ground)</h4>
+            <p>Matched footer and dark-header lockup preserving crisp legibility at small screen widths.</p>
+          </div>
+        </div>
+        <div class="logo-tile">
+          <div class="logo-stage light">
+            <img src="logo/sg-seal-badge.svg" alt="Stone Garden Botanical Seal Badge SVG" />
+          </div>
+          <div class="logo-caption">
+            <h4>Circular Botanical Seal (Avatar &amp; Stamp)</h4>
+            <p>Purpose-built for Instagram, Facebook, and Pinterest avatars, favicons, and brochure wax-seal accents.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 03: TYPOGRAPHY & VOICE -->
+    <section class="slide" id="slide-3">
+      <div class="slide-header">
+        <div>
+          <div class="slide-kicker">03 / Typography &amp; Brand Voice</div>
+          <h2>Editorial New England Warmth. Zero Script Fonts.</h2>
+        </div>
+        <p class="slide-sub">
+          Every heading pairs architectural calm with human readability. No cursive script fonts, no thin unreadable hairlines, and no micro-text below 14px.
+        </p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 24px;">
+        <div class="panel">
+          <div class="slide-kicker">Display &amp; Section Headings</div>
+          <div class="serif" style="font-size:48px; line-height:1.08; color:var(--pine); margin:8px 0 14px;">Fraunces Regular &amp; Medium</div>
+          <p style="margin-bottom:16px;">
+            An organic, soft-serif editorial typeface with unmistakable warmth that echoes New England stonework and botanical design without ever feeling generic or templated.
+          </p>
+          <div style="padding-top:16px; border-top:1px solid var(--line); display:flex; flex-direction:column; gap:10px;">
+            <div class="serif" style="font-size:34px; color:var(--pine);">H1: Waterfront Weddings on the Connecticut River.</div>
+            <div class="serif" style="font-size:26px; color:var(--pine);">H2: Four Seamless Settings Across One Private Estate.</div>
+            <div class="serif" style="font-size:21px; color:var(--pine);">H3: Farm-Grown Florals by To Have and To Grow.</div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="slide-kicker">Body, Forms &amp; UI Controls</div>
+          <div style="font-size:36px; font-weight:600; line-height:1.15; color:var(--pine); margin:8px 0 14px;">Plus Jakarta Sans</div>
+          <p style="margin-bottom:16px;">
+            Clean geometric sans-serif tuned for fast scanning on both mobile phones and large desktop monitors. Body paragraphs stay at 16px, bullets at 15px, and table/form labels at 14px minimum.
+          </p>
+          <div style="padding-top:16px; border-top:1px solid var(--line); display:flex; flex-direction:column; gap:10px;">
+            <div style="font-size:16px; color:var(--ink);"><strong>Body (16px / 1.65):</strong> Say your vows overlooking miles of riverfront, dine inside our modern glass Garden Tent, and celebrate with flowers grown right on our farm.</div>
+            <div style="font-size:14px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--brass);">Eyebrow Label (14px Uppercase): Westmoreland, New Hampshire</div>
+            <div class="mono" style="font-size:14px; color:var(--moss);">Mono Spec (14px): #1E2B26 · Up to 200 Guests · 603-439-7203</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <div class="panel tint">
+          <h3>Waterfront Calm</h3>
+          <p>Lead with the rare Connecticut River view and secluded 200-guest privacy in Southern New Hampshire.</p>
+        </div>
+        <div class="panel tint">
+          <h3>Weather-Proof Glass</h3>
+          <p>Spotlight the modern, watertight glass Garden Tent as an architectural differentiator over standard white pole tents.</p>
+        </div>
+        <div class="panel tint">
+          <h3>Farm-to-Aisle</h3>
+          <p>Highlight To Have and To Grow florals (grown onsite, no minimum for venue couples) and handcrafted simple syrups.</p>
+        </div>
+        <div class="panel tint">
+          <h3>Hospitality Heritage</h3>
+          <p>Honor Grace Stone's gathering legacy and Kristen and Frank Riley's 30+ years of hands-on hospitality.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 04: LIVE WEBSITE MOCKUP -->
+    <section class="slide" id="slide-4">
+      <div class="slide-header">
+        <div>
+          <div class="slide-kicker">04 / Bespoke Website Mockup</div>
+          <h2>Engineered Around Brochure Conversions &amp; Booked Weddings.</h2>
+        </div>
+        <p class="slide-sub">
+          Click any navigation item, space tab, FAQ item, or brochure CTA inside the live preview below. Every click stays inside the website preview with zero outbound exits and a required phone field on the brochure form.
+        </p>
+      </div>
+
+      <div class="preview-toolbar">
+        <div class="toolbar-group">
+          <button type="button" class="tb-btn active" id="btnDesktop" onclick="setPreviewMode('desktop')">Desktop View</button>
+          <button type="button" class="tb-btn" id="btnMobile" onclick="setPreviewMode('mobile')">Mobile (390px)</button>
+        </div>
+        <div class="toolbar-group">
+          <button type="button" class="tb-btn" onclick="openFullscreen()">Full Screen</button>
+          <a href="website.html" target="_blank" rel="noopener" class="tb-btn">Open in New Tab ↗</a>
+        </div>
+      </div>
+      <div class="preview-stage">
+        <iframe
+          id="sitePreviewFrame"
+          class="preview-frame"
+          src="website.html"
+          title="Stone Garden Weddings Bespoke Website Preview"
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- SLIDE 05: LEAD-TUNED SOCIAL PROFILE MOCKUPS -->
+    <section class="slide" id="slide-5">
+      <div class="slide-header">
+        <div>
+          <div class="slide-kicker">05 / Lead-Tuned Social Profiles</div>
+          <h2>Turning Profile Visits Into Brochure Requests.</h2>
+        </div>
+        <p class="slide-sub">
+          Visual mockups for all three verified active Stone Garden social channels (Instagram, Facebook, and Pinterest), tuned so every bio, CTA button, highlight, and cover banner drives couples directly to the Wedding Brochure.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Instagram Mockup -->
+        <div class="social-mock">
+          <div class="sm-top">
+            <span>Instagram · @stonegardennh</span>
+            <span>Lead-Tuned Mockup</span>
+          </div>
+          <div class="ig-head">
+            <div class="sm-avatar"><img src="logo/sg-seal-badge.svg" alt="Stone Garden Instagram Avatar" /></div>
+            <div class="ig-stats">
+              <div><strong>Riverfront</strong>Venue</div>
+              <div><strong>200</strong>Max Guests</div>
+              <div><strong>NH</strong>Flower Farm</div>
+            </div>
+          </div>
+          <div class="ig-bio">
+            <div class="handle">Stone Garden | NH Waterfront Wedding Venue</div>
+            Connecticut River Venue + Flower Farm · Westmoreland, NH<br />
+            Glass Garden Tent · Up to 200 Guests · In-House Florals &amp; Bar<br />
+            Get our Wedding Brochure &amp; Open Dates below
+            <span class="link">stonegardenweddings.com/brochure</span>
+          </div>
+          <div class="ig-actions">
+            <div class="ig-btn">Get Brochure</div>
+            <div class="ig-btn sec">Call 603-439-7203</div>
+          </div>
+          <div class="ig-highlights">
+            <div class="ig-hl">
+              <div class="ig-hl-ring"><img src="photos/01-garden-tent-exterior.jpg" alt="Garden Tent Highlight" /></div>
+              Garden Tent
+            </div>
+            <div class="ig-hl">
+              <div class="ig-hl-ring"><img src="photos/04-waterfront-gazebo-lawn.jpg" alt="Waterfront Highlight" /></div>
+              Waterfront
+            </div>
+            <div class="ig-hl">
+              <div class="ig-hl-ring"><img src="photos/15-farm-grown-florals-table.jpg" alt="Farm Florals Highlight" /></div>
+              Florals
+            </div>
+            <div class="ig-hl">
+              <div class="ig-hl-ring"><img src="photos/13-handcrafted-syrups-bar.jpg" alt="Mixology Highlight" /></div>
+              Mixology
+            </div>
+            <div class="ig-hl">
+              <div class="ig-hl-ring"><img src="photos/06-couple-river-arbor.jpg" alt="Brochure Highlight" /></div>
+              Brochure
+            </div>
+          </div>
+          <div class="ig-grid">
+            <img src="photos/02-garden-tent-golden-hour.jpg" alt="Garden Tent at Golden Hour" />
+            <img src="photos/06-couple-river-arbor.jpg" alt="Riverfront Couple Portrait" />
+            <img src="photos/14-floral-chandelier-tent.jpg" alt="Floral Chandelier" />
+            <img src="photos/04-waterfront-gazebo-lawn.jpg" alt="Waterfront Gazebo Ceremony" />
+            <img src="photos/12-timber-bar-firepit.jpg" alt="Timber Bar and Firepit" />
+            <img src="photos/10-orchard-string-lights-night.jpg" alt="String-Lit Orchard Lounge" />
+          </div>
+        </div>
+
+        <!-- Facebook Mockup -->
+        <div class="social-mock">
+          <div class="sm-top">
+            <span>Facebook · /stonegardenweddings</span>
+            <span>Lead-Tuned Mockup</span>
+          </div>
+          <div class="fb-cover">
+            <img src="photos/02-garden-tent-golden-hour.jpg" alt="Stone Garden Facebook Cover Banner" />
+          </div>
+          <div class="fb-head">
+            <div class="fb-row">
+              <div class="sm-avatar" style="width:62px; height:62px;"><img src="logo/sg-seal-badge.svg" alt="Stone Garden Facebook Avatar" /></div>
+              <div>
+                <div style="font-weight:700; font-size:17px; color:var(--pine);">Stone Garden Weddings</div>
+                <div style="font-size:13px; color:var(--muted);">Waterfront Wedding Venue &amp; Flower Farm · Westmoreland, NH</div>
+              </div>
+            </div>
+            <div style="font-size:14px; color:var(--ink);">
+              Modern glass Garden Tent, Connecticut River ceremonies, farm-grown florals, and signature mixology for up to 200 guests.
+            </div>
+            <div class="fb-cta-bar">
+              <div class="ig-btn" style="flex:1;">Request Pricing Brochure</div>
+              <div class="ig-btn sec">Message</div>
+            </div>
+          </div>
+          <div class="fb-post">
+            <div style="font-size:13px; font-weight:700; color:var(--brass); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:4px;">Pinned Post</div>
+            <div>
+              Engaged and looking at Southern New Hampshire waterfront venues? Request our Wedding Brochure to see the glass Garden Tent, riverfront gazebo, farm-grown florals, and open dates for your season.
+            </div>
+            <div class="fb-post-img">
+              <img src="photos/05-riverfront-ceremony-arbor.jpg" alt="Pinned Facebook Post Photo" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Pinterest Mockup -->
+        <div class="social-mock">
+          <div class="sm-top">
+            <span>Pinterest · @stonegardenweddingsnh</span>
+            <span>Lead-Tuned Mockup</span>
+          </div>
+          <div style="padding:20px; text-align:center;">
+            <div class="sm-avatar" style="margin:0 auto 10px;"><img src="logo/sg-seal-badge.svg" alt="Stone Garden Pinterest Avatar" /></div>
+            <div style="font-weight:700; font-size:18px; color:var(--pine);">Stone Garden Weddings NH</div>
+            <div style="font-size:14px; color:var(--muted); margin:4px 0 10px;">
+              Southern NH waterfront wedding venue &amp; flower farm on the Connecticut River. Click any board to request our Wedding Brochure.
+            </div>
+            <div style="font-size:14px; font-weight:700; color:var(--moss);">stonegardenweddings.com/brochure</div>
+          </div>
+          <div class="pin-boards">
+            <div class="pin-board">
+              <img src="photos/03-garden-tent-interior.jpg" alt="Glass Garden Tent Board" />
+              <strong>Glass Garden Tent</strong>
+              <span>Watertight receptions</span>
+            </div>
+            <div class="pin-board">
+              <img src="photos/07-twilight-river-gazebo.jpg" alt="Waterfront Ceremonies Board" />
+              <strong>Riverfront Vows</strong>
+              <span>Connecticut River views</span>
+            </div>
+            <div class="pin-board">
+              <img src="photos/15-farm-grown-florals-table.jpg" alt="Farm Florals Board" />
+              <strong>Farm-Grown Florals</strong>
+              <span>To Have and To Grow</span>
+            </div>
+            <div class="pin-board">
+              <img src="photos/13-handcrafted-syrups-bar.jpg" alt="Mixology Board" />
+              <strong>Signature Mixology</strong>
+              <span>House simple syrups</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 06: BROCHURE-FIRST LEAD CAPTURE -->
+    <section class="slide" id="slide-6">
+      <div class="slide-header">
+        <div>
+          <div class="slide-kicker">06 / Lead-Capture &amp; Conversion Architecture</div>
+          <h2>Fixing Conversion Leaks Without Altering the Sales Process.</h2>
+        </div>
+        <p class="slide-sub">
+          Stone Garden already uses Wedding Booking System forms on /services and /book-now. Our redesign removes every friction point standing between a couple's first visit and a completed brochure request.
+        </p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 24px;">
+        <div class="panel">
+          <h3>4 Live Audit Findings on stonegardenweddings.com</h3>
+          <ul class="clean-list">
+            <li><strong>Buried Brochure CTA:</strong> The homepage treats About, Blog, Gallery, Pricing, and Book as 5 equal cards with no clear above-the-fold brochure path.</li>
+            <li><strong>Visible Broken Form Error:</strong> Both the homepage and /planning-services display a live Squarespace error ("This newsletter signup form needs a storage option").</li>
+            <li><strong>Confusing Navigation Slugs:</strong> Clicking /packages loads the About Us page, while /services holds the brochure download form.</li>
+            <li><strong>Public Pricing Leaks:</strong> /planning-services and /floral-services expose dollar rates publicly, letting window shoppers leave without opting in.</li>
+          </ul>
+        </div>
+
+        <div class="panel dark">
+          <h3>Brochure Form Blueprint (Preserving WBS Flow)</h3>
+          <p>Keep Kristen and Frank's existing brochure-to-tour workflow intact while upgrading every touchpoint to feed their live WBS form.</p>
+          <ul class="clean-list">
+            <li><strong>Required Phone Number (type="tel"):</strong> Mandatory field with clear text-delivery note so the team can call and text immediately.</li>
+            <li><strong>Zero Outbound Leaks:</strong> No external social icons or off-site links inside the conversion funnel pulling couples away from the brochure form.</li>
+            <li><strong>Pricing Behind the Brochure:</strong> Move planning, floral, and venue investment details inside the brochure so every price-curious couple becomes a lead.</li>
+            <li><strong>Consistent CTA Rhythm:</strong> Every section (Hero, Services, Gallery, FAQ) scrolls smoothly to #brochure.</li>
+          </ul>
+        </div>
+      </div>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Form Field</th>
+            <th>Input Type</th>
+            <th>Requirement</th>
+            <th>Conversion &amp; Follow-Up Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>First &amp; Last Name</strong></td>
+            <td class="mono">text</td>
+            <td>Required</td>
+            <td>Personalizes instant brochure email, SMS, and Kristen &amp; Frank's outreach.</td>
+          </tr>
+          <tr>
+            <td><strong>Email Address</strong></td>
+            <td class="mono">email</td>
+            <td>Required</td>
+            <td>Delivers the full PDF/digital Stone Garden Wedding Brochure and seasonal availability guide.</td>
+          </tr>
+          <tr>
+            <td><strong>Phone Number</strong></td>
+            <td class="mono">tel</td>
+            <td><strong>Required</strong></td>
+            <td>Essential for instant SMS brochure link delivery and fast follow-up calls (cannot call or text without it).</td>
+          </tr>
+          <tr>
+            <td><strong>Preferred Season or Date</strong></td>
+            <td class="mono">text</td>
+            <td>Optional</td>
+            <td>Flags open peak dates in Southern New Hampshire without creating friction for early planners.</td>
+          </tr>
+          <tr>
+            <td><strong>Estimated Guest Count</strong></td>
+            <td class="mono">select</td>
+            <td>Optional</td>
+            <td>Segments celebrations up to 200 guests so follow-up speaks to their exact layout.</td>
+          </tr>
+          <tr>
+            <td><strong>In-House Services Interest</strong></td>
+            <td class="mono">checkbox</td>
+            <td>Optional</td>
+            <td>Identifies high-value add-on leads for To Have and To Grow florals, planning, and signature mixology.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SLIDE 07: SQUARESPACE 7.1 EXECUTION PLAN -->
+    <section class="slide" id="slide-7">
+      <div class="slide-header">
+        <div>
+          <div class="slide-kicker">07 / Platform Execution Plan</div>
+          <h2>4-Phase Rollout Built for Squarespace 7.1.</h2>
+        </div>
+        <p class="slide-sub">
+          Zero platform migration required. Every design upgrade, SVG lockup, and WBS brochure embed deploys directly inside Stone Garden's existing Squarespace 7.1 Fluid Engine site.
+        </p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 24px;">
+        <div class="panel">
+          <div class="slide-kicker">Phase 1 · Days 1 to 3</div>
+          <h3>Stop the Leaks &amp; Clean Up Live Errors</h3>
+          <ul class="clean-list">
+            <li>Delete the broken Squarespace Newsletter Block from the homepage and /planning-services immediately.</li>
+            <li>Remove "Powered by Squarespace" from the global footer.</li>
+            <li>Replace the holiday-collage PNG header logo with the clean vector SVG / transparent PNG lockup.</li>
+            <li>Fix URL and nav confusion (/packages vs /about, /services vs /brochure) with clean 301 redirects.</li>
+            <li>Gate public floral and planning pricing behind the WBS brochure form so window shoppers opt in.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <div class="slide-kicker">Phase 2 · Days 4 to 10</div>
+          <h3>Deploy the New Homepage &amp; Brochure Funnel</h3>
+          <ul class="clean-list">
+            <li>Apply the Deep River Pine, Riverstone Linen, and Fraunces + Plus Jakarta Sans styles in Squarespace Site Styles.</li>
+            <li>Rebuild the above-the-fold split hero featuring the glass Garden Tent and primary "Request the Wedding Brochure" button.</li>
+            <li>Publish the 4 space showcases (Garden Tent, Waterfront Gazebo, Apple Orchard, Timber Bar &amp; Firepit) with verified matched photography.</li>
+            <li>Embed the live WBS brochure form (with required Phone Number field) directly on the homepage and dedicated /brochure landing page.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <div class="slide-kicker">Phase 3 · Days 11 to 14</div>
+          <h3>Launch Lead-Tuned Social Profiles</h3>
+          <ul class="clean-list">
+            <li>Update Instagram (@stonegardennh), Facebook (/stonegardenweddings), and Pinterest (@stonegardenweddingsnh) with the circular SG Botanical Seal avatar.</li>
+            <li>Replace generic bio links with a single dedicated brochure link (stonegardenweddings.com/brochure) tagged with UTM parameters.</li>
+            <li>Install the 5 Instagram Story Highlights (Garden Tent, Waterfront, Florals, Mixology, Brochure) and Facebook pinned brochure post.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <div class="slide-kicker">Phase 4 · Days 15 to 21</div>
+          <h3>Technical SEO, Schema &amp; Speed QA</h3>
+          <ul class="clean-list">
+            <li>Compress oversized 2500px+ gallery images to fast WebP/JPEG targets under 350 KB each.</li>
+            <li>Inject EventVenue and FAQPage JSON-LD schema into Squarespace Code Injection (Header).</li>
+            <li>Verify Google Business Profile NAP consistency (1054 River Rd, Westmoreland, NH 03467 · 603-439-7203).</li>
+            <li>Test desktop, 2560px monitor, and mobile hamburger + brochure form submissions end to end.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 08: SEO / AEO / GEO & PVR -->
+    <section class="slide" id="slide-8">
+      <div class="slide-header">
+        <div>
+          <div class="slide-kicker">08 / Local SEO, AEO &amp; GEO Strategy</div>
+          <h2>Own Southern New Hampshire Waterfront Wedding Search &amp; AI Answers.</h2>
+        </div>
+        <p class="slide-sub">
+          Structured so both Google local search and AI answer engines (ChatGPT, Perplexity, Google AI Overviews) cite Stone Garden as the premier Connecticut River glass-tent wedding venue and flower farm in New Hampshire.
+        </p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom: 24px;">
+        <div class="panel">
+          <h3>Local SEO Targets</h3>
+          <ul class="clean-list">
+            <li>Waterfront wedding venue Southern NH</li>
+            <li>Glass tent wedding venue New Hampshire</li>
+            <li>Connecticut River wedding venue NH</li>
+            <li>Flower farm wedding venue New England</li>
+            <li>Outdoor wedding venues near Keene NH</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>AEO (Answer Engine Optimization)</h3>
+          <ul class="clean-list">
+            <li>Direct, concise 40 to 60 word FAQ answers on guest capacity (up to 200), rain plan (watertight glass Garden Tent), and in-house florals/bar.</li>
+            <li>Clear entity facts in plain prose so AI assistants extract accurate venue specs without hallucinating capacity or amenities.</li>
+            <li>Structured FAQPage schema paired with EventVenue schema.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>GEO (Generative Engine Authority)</h3>
+          <ul class="clean-list">
+            <li>Consistent NAP across stonegardenweddings.com, Google Business Profile, The Knot, Zola, Instagram, Facebook, and Pinterest.</li>
+            <li>Distinctive entity differentiators repeated cleanly: Westmoreland NH, Connecticut River frontage, modern glass Garden Tent, To Have and To Grow flower farm.</li>
+            <li>Original Grace Stone &amp; Kristen/Frank Riley heritage copy that competitors cannot replicate.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 24px;">
+        <div>
+          <div class="slide-kicker" style="margin-bottom:8px;">Ready-to-Paste Squarespace JSON-LD Schema</div>
+          <div class="code-block">{
+  "@context": "https://schema.org",
+  "@type": "EventVenue",
+  "name": "Stone Garden Weddings",
+  "url": "https://www.stonegardenweddings.com/",
+  "telephone": "+1-603-439-7203",
+  "email": "info@stonegardenweddings.com",
+  "maximumAttendeeCapacity": 200,
+  "description": "Southern NH waterfront wedding venue and flower farm overlooking the Connecticut River with a modern glass Garden Tent, Waterfront Gazebo, Apple Orchard, in-house florals, and signature mixology.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1054 River Rd",
+    "addressLocality": "Westmoreland",
+    "addressRegion": "NH",
+    "postalCode": "03467",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.instagram.com/stonegardennh",
+    "https://www.facebook.com/stonegardenweddings",
+    "https://www.pinterest.com/stonegardenweddingsnh/_saved/"
+  ]
+}</div>
+        </div>
+
+        <div class="panel tint" style="display:flex; flex-direction:column; justify-content:space-between;">
+          <div>
+            <div class="slide-kicker">Peak Video Reviews (PVR) Opportunity</div>
+            <h3>Build Authentic Couple Video Proof on the Riverfront.</h3>
+            <p style="margin-bottom:14px;">
+              Our research confirmed Stone Garden Weddings does not yet have a dedicated YouTube channel or Peak Video Reviews (PVR) couple story library live online. Adding 3 to 5 short, candid couple video reviews filmed right after their reception or ceremony gives prospective couples the emotional proof photos alone cannot match.
+            </p>
+            <ul class="clean-list">
+              <li>Embed short couple video stories directly above the brochure request form to lift brochure conversion rates.</li>
+              <li>Publish full transcripts and VideoObject schema on YouTube and stonegardenweddings.com so AI engines index real couple language about Kristen, Frank, the glass Garden Tent, and the farm florals.</li>
+              <li>Repurpose vertical cuts into Instagram Reels and pinned Facebook posts pointing straight to the Wedding Brochure.</li>
+            </ul>
+          </div>
+          <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--line-strong); font-size:14px; color:var(--pine);">
+            <strong>Next Step:</strong> Launch Phases 1 and 2 on Squarespace 7.1 first, then layer in Peak Video Reviews during the upcoming wedding season.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="deck-footer">
+    <button type="button" class="nav-btn" id="prevBtn" onclick="stepSlide(-1)">← Previous</button>
+    <div class="mono" style="font-size:14px; color:var(--muted);" id="slideCounter">Slide 00 of 08</div>
+    <button type="button" class="nav-btn primary" id="nextBtn" onclick="stepSlide(1)">Next Section →</button>
+  </footer>
+
+  <!-- Full Screen Website Preview Overlay -->
+  <div class="fs-overlay" id="fsOverlay" aria-hidden="true">
+    <div class="fs-bar">
+      <div style="display:flex; align-items:center; gap:14px;">
+        <strong style="font-size:15px;">Stone Garden Weddings · Live Website Mockup</strong>
+        <button type="button" class="tb-btn active" id="fsBtnDesktop" onclick="setFsMode('desktop')">Desktop</button>
+        <button type="button" class="tb-btn" id="fsBtnMobile" onclick="setFsMode('mobile')">Mobile (390px)</button>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <a href="website.html" target="_blank" rel="noopener" class="tb-btn">Open in New Tab ↗</a>
+        <button type="button" class="tb-btn" onclick="closeFullscreen()">Exit Full Screen (Esc)</button>
+      </div>
+    </div>
+    <div class="fs-body" id="fsBody">
+      <iframe id="fsFrame" class="fs-frame" src="website.html" title="Stone Garden Weddings Full Screen Preview"></iframe>
+    </div>
+  </div>
+
+  <script>
+    let currentSlide = 0;
+    const totalSlides = 9;
+    const slides = document.querySelectorAll('.slide');
+    const tabs = document.querySelectorAll('.slide-tab');
+    const counter = document.getElementById('slideCounter');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+
+    function goSlide(n) {
+      if (n < 0 || n >= totalSlides) return;
+      currentSlide = n;
+      slides.forEach((s, i) => s.classList.toggle('active', i === n));
+      tabs.forEach((t, i) => t.classList.toggle('active', i === n));
+      counter.textContent = 'Slide ' + String(n).padStart(2, '0') + ' of 08';
+      prevBtn.style.visibility = n === 0 ? 'hidden' : 'visible';
+      nextBtn.style.visibility = n === totalSlides - 1 ? 'hidden' : 'visible';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    function stepSlide(delta) { goSlide(currentSlide + delta); }
+
+    tabs.forEach(t => {
+      t.addEventListener('click', () => goSlide(Number(t.getAttribute('data-slide'))));
+    });
+
+    function setPreviewMode(mode) {
+      const frame = document.getElementById('sitePreviewFrame');
+      const dBtn = document.getElementById('btnDesktop');
+      const mBtn = document.getElementById('btnMobile');
+      const isMobile = mode === 'mobile';
+      frame.classList.toggle('mobile', isMobile);
+      dBtn.classList.toggle('active', !isMobile);
+      mBtn.classList.toggle('active', isMobile);
+    }
+
+    function openFullscreen() {
+      const ov = document.getElementById('fsOverlay');
+      ov.classList.add('open');
+      ov.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeFullscreen() {
+      const ov = document.getElementById('fsOverlay');
+      ov.classList.remove('open');
+      ov.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+    function setFsMode(mode) {
+      const frame = document.getElementById('fsFrame');
+      const body = document.getElementById('fsBody');
+      const dBtn = document.getElementById('fsBtnDesktop');
+      const mBtn = document.getElementById('fsBtnMobile');
+      const isMobile = mode === 'mobile';
+      frame.classList.toggle('mobile', isMobile);
+      body.classList.toggle('mobile-pad', isMobile);
+      dBtn.classList.toggle('active', !isMobile);
+      mBtn.classList.toggle('active', isMobile);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const ov = document.getElementById('fsOverlay');
+        if (ov.classList.contains('open')) closeFullscreen();
+      }
+    });
+
+    goSlide(0);
+  </script>
+</body>
+</html>
