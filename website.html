@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Stone Garden Weddings | Southern NH Waterfront Wedding Venue &amp; Flower Farm</title>
   <meta name="description" content="Waterfront weddings overlooking the Connecticut River in Westmoreland, NH. Modern glass Garden Tent, Waterfront Gazebo, Apple Orchard, farm-grown florals, and signature mixology for up to 200 guests." />
+  <link rel="icon" type="image/svg+xml" href="logo/sg-seal-badge.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -27,7 +28,7 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--linen);
@@ -35,7 +36,7 @@
       font-size: 16px;
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
+      overflow-x: clip;
     }
     h1, h2, h3, h4, .serif {
       font-family: 'Fraunces', Georgia, serif;
@@ -834,8 +835,14 @@
         min-height: auto;
       }
       .hero-copy {
-        padding: 36px 20px 28px;
+        padding: 24px 20px 20px;
       }
+      .hero h1 { font-size: 34px; margin-bottom: 12px; }
+      .hero p.lead { font-size: 15px; margin-bottom: 18px; }
+      .hero-actions { margin-bottom: 20px; gap: 10px; }
+      .hero-meta { padding-top: 16px; gap: 14px; }
+      .footer-brand img { max-width: 100%; height: auto; max-height: 36px; }
+      .brand-link img { max-width: 220px; height: auto; }
       .hero-media {
         min-height: 290px;
         aspect-ratio: 3 / 2;
