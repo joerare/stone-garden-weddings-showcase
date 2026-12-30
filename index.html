@@ -88,24 +88,27 @@
     .wbs-fs-frame.is-mobile { width: 390px; max-width: 100%; border: 8px solid #1E2B26; border-radius: 28px; }
     body.wbs-fs-lock { overflow: hidden; }
   </style>
-  <link rel="icon" type="image/svg+xml" href="logo/sg-seal-badge.svg" />
+  <link rel="icon" type="image/png" href="logo/stone-garden-favicon.png" />
   <style id="wbs-template-colors">
     /* Stone Garden Weddings Riverfront & Glasshouse shell palette. */
     :root { --wbs-shell-bg: #1E2B26; --wbs-shell-accent: #C9B08A; --wbs-shell-accent-strong: #8C6B4A; --wbs-shell-text: #F7F4EE; }
+  </style>
+  <style id="sg-real-logo">
+    .wbs-header { height: 76px; }
+    .wbs-brand > div { width: 110px; }
+    @media (max-width: 640px) {
+      .wbs-header { height: 68px; }
+      .wbs-brand > div { width: 88px; }
+      .wbs-brand img { height: 52px !important; }
+      .wbs-menu-panel { top: 74px; }
+    }
   </style>
 </head>
 <body class="flex flex-col h-screen w-screen overflow-hidden">
   <header class="wbs-header" id="wbsHeader">
     <div class="wbs-header-left">
       <button type="button" id="brandHomeBtn" title="Return to 00 Cover" aria-label="Return to 00 Cover" class="wbs-brand">
-        <div><svg style="width:100%;height:auto;display:block;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 72" width="460" height="72" role="img" aria-label="Stone Garden">
-  <circle cx="36" cy="36" r="28" fill="none" stroke="#E6DFD1" stroke-width="1.6"/>
-  <circle cx="36" cy="36" r="23" fill="none" stroke="#C9B08A" stroke-width="1" stroke-opacity="0.7"/>
-  <text x="36" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="500" letter-spacing="1.5" fill="#FAF7F0">SG</text>
-  <line x1="80" y1="16" x2="80" y2="56" stroke="#C9B08A" stroke-width="1.2" stroke-opacity="0.5"/>
-  <text x="98" y="36" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="500" letter-spacing="4.5" fill="#FAF7F0">STONE GARDEN</text>
-  <text x="99" y="54" font-family="'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="3.2" fill="#D0DACF">WATERFRONT VENUE &amp; FLOWER FARM</text>
-</svg></div>
+        <div><img src="logo/stone-garden-logo-light.png" alt="Stone Garden" width="1080" height="637" style="height:64px;width:auto;max-width:100%;object-fit:contain;display:block;" /></div>
       </button>
       <div class="wbs-divider" aria-hidden="true"></div>
       <div class="wbs-menu" id="wbsMenuWrap">
@@ -909,6 +912,9 @@
     .cv-launch button { padding: 15px 30px; border-radius: 8px; border: 0; background: var(--brass); color: #fff; font: 600 16px/1 'Plus Jakarta Sans', sans-serif; cursor: pointer; }
     @media (max-width: 900px) { .cv-stats, .cv-goals, .cv-grid { grid-template-columns: minmax(0,1fr); } .comp-card.wide { grid-column: auto; } .cv-inner { padding: 36px 18px 44px; } .cv-goals { padding: 36px 18px; } .cv-index { padding: 0 18px 56px; } }
 </style>
+<style>
+    .cv-top img { width: 180px; }
+</style>
 </head>
 <body>
 
@@ -917,7 +923,7 @@
     <div class="scrim"></div>
     <div class="cv-inner">
       <div class="cv-top">
-        <img src="logo/sg-reversed-light.svg" alt="Stone Garden Wedding Venue and Flower Farm" />
+        <img src="logo/stone-garden-logo-light.png" alt="Stone Garden Wedding Venue and Flower Farm" />
         <div class="cv-top-actions">
           <span class="cv-pill">Westmoreland, NH &middot; Wedding Venue Showcase</span>
           <a href="#S5" class="cv-enter">Enter Showcase &rarr;</a>
@@ -929,7 +935,7 @@
       <div class="cv-stats">
         <div><div class="n">Up to 200</div><div class="l">Guests on the Connecticut River</div></div>
         <div><div class="n">4 Spaces</div><div class="l">Garden Tent, Waterfront Gazebo, Apple Orchard, Timber Bar &amp; Firepit</div></div>
-        <div><div class="n">5 SVG Lockups</div><div class="l">Botanical SG Identity Preserved in Vector</div></div>
+        <div><div class="n">Original Logo</div><div class="l">Stone Garden's Existing Logo in Light and Dark</div></div>
         <div><div class="n">30+ Years</div><div class="l">Hospitality From Kristen &amp; Frank Riley</div></div>
       </div>
     </div>
@@ -963,9 +969,9 @@
     </div>
     <div class="cv-grid">
       <button type="button" data-comp="1" class="comp-card">
-        <div class="top"><span class="num">01 &rarr;</span><span class="tag">Vector SVG</span></div>
+        <div class="top"><span class="num">01 &rarr;</span><span class="tag">Original Logo</span></div>
         <h3>Official Logo Views</h3>
-        <p>The legacy PNG beside 5 crisp botanical SG vector lockups for headers, footers, covers, and social avatars.</p>
+        <p>Stone Garden's existing logo in light and dark versions for headers, footers, covers, and social avatars.</p>
         <span class="go">Open Component &rarr;</span>
       </button>
       <button type="button" data-comp="2" class="comp-card">
@@ -1725,81 +1731,87 @@
     .pvr-strip p { font-size: 15px; color: var(--muted); max-width: 860px; }
     .pvr-next { font-size: 14px; color: var(--pine); font-weight: 600; }
 </style>
+<style>
+    .logo-stage { height: 300px; padding: 28px; position: relative; overflow: hidden; }
+    .logo-stage img { max-height: 240px; width: auto; max-width: 100%; object-fit: contain; }
+    .logo-stage img.logo-avatar { width: 190px; height: 190px; border-radius: 50%; }
+    .logo-stage img[src="logo/original-logo.png"] { max-height: 290px; width: 290px; height: auto; }
+    .logo-stage.logo-photo { background: linear-gradient(rgba(30,43,38,0.62), rgba(30,43,38,0.62)), url("photos/02-garden-tent-golden-hour.jpg") center / cover; }
+    @media (max-width: 640px) { .logo-stage { height: 240px; } }
+</style>
 </head>
 <body>
 <div class="wrap">
       <div class="slide-header">
         <div>
           <div class="slide-kicker">01 &middot; Logo Views</div>
-          <h1>Preserving the Botanical SG Identity in Crisp Vector Form.</h1>
+          <h1>The Stone Garden Logo, in Light and Dark.</h1>
         </div>
         <p class="slide-sub">
-          Stone Garden's live Squarespace header currently serves a raster PNG file named after an Instagram holiday collage. We kept the signature SG monogram and flanking botanical vines while removing rough script strokes and building 5 razor-sharp SVG lockups.
+          Every mockup uses Stone Garden's existing logo, exactly as it appears on stonegardenweddings.com. The hand-lettered SG, leafy vine, bold wordmark, stacked layout, and tagline remain unchanged.
         </p>
       </div>
 
       <div class="grid-3" style="margin-bottom: 24px;">
         <div class="logo-tile">
-          <div class="logo-stage black">
-            <img src="logo/original-logo.png" alt="Current legacy PNG logo from stonegardenweddings.com" />
-          </div>
-          <div class="logo-caption">
-            <h4>Current Live PNG (Before)</h4>
-            <p>White-only raster PNG on black background. Cannot scale cleanly onto light headers, menus, or print brochures.</p>
-          </div>
-        </div>
-        <div class="logo-tile">
           <div class="logo-stage light">
-            <img src="logo/sg-primary-dark.svg" alt="Stone Garden Primary Dark SVG Logo" />
+            <img src="logo/stone-garden-logo-dark.png" alt="Stone Garden logo in Deep River Pine" />
           </div>
           <div class="logo-caption">
-            <h4>Primary Dark Lockup (SVG)</h4>
-            <p>Refined serif SG monogram inside a Harvest Brass ring, flanked by botanical vines, for covers, brochures, and signage.</p>
+            <h4>Dark Logo on Light Ground</h4>
+            <p>Stone Garden's original logo in Deep River Pine, for the website header, brochures, and signage.</p>
           </div>
         </div>
         <div class="logo-tile">
           <div class="logo-stage dark">
-            <img src="logo/sg-reversed-light.svg" alt="Stone Garden Reversed Light SVG Logo" />
+            <img src="logo/stone-garden-logo-light.png" alt="Stone Garden logo in white" />
           </div>
           <div class="logo-caption">
-            <h4>Reversed Light Lockup (SVG)</h4>
-            <p>For Deep River Pine footers, evening event menus, dark overlays, and social cover banners.</p>
+            <h4>Light Logo on Dark Ground</h4>
+            <p>Stone Garden's original logo in white, matching the live website, for footers, evening menus, and social cover banners.</p>
+          </div>
+        </div>
+        <div class="logo-tile">
+          <div class="logo-stage linen">
+            <img src="logo/stone-garden-logo-dark.png" alt="Stone Garden dark logo on Riverstone Linen" />
+          </div>
+          <div class="logo-caption">
+            <h4>Dark Logo on Riverstone Linen</h4>
+            <p>The same stacked logo on the main page background, for printed stationery and editorial pages.</p>
           </div>
         </div>
       </div>
 
       <div class="grid-3">
         <div class="logo-tile">
-          <div class="logo-stage linen">
-            <img src="logo/sg-horizontal-dark.svg" alt="Stone Garden Horizontal Header SVG Logo" />
-          </div>
-          <div class="logo-caption">
-            <h4>Horizontal Nav Lockup (Light Ground)</h4>
-            <p>Compact 44px height lockup built specifically for the sticky website navigation bar on desktop and mobile.</p>
-          </div>
-        </div>
-        <div class="logo-tile">
           <div class="logo-stage dark">
-            <img src="logo/sg-horizontal-light.svg" alt="Stone Garden Horizontal Footer SVG Logo" />
+            <img class="logo-avatar" src="logo/stone-garden-avatar.png" alt="Stone Garden SG with leafy vine avatar" />
           </div>
           <div class="logo-caption">
-            <h4>Horizontal Nav Lockup (Dark Ground)</h4>
-            <p>Matched footer and dark-header lockup preserving crisp legibility at small screen widths.</p>
+            <h4>SG with Leafy Vine (Avatar &amp; Favicon)</h4>
+            <p>The hand-lettered SG and leafy vine cropped from the original logo, for Instagram, Facebook, and Pinterest avatars and the favicon.</p>
           </div>
         </div>
         <div class="logo-tile">
-          <div class="logo-stage light">
-            <img src="logo/sg-seal-badge.svg" alt="Stone Garden Botanical Seal Badge SVG" />
+          <div class="logo-stage dark logo-photo">
+            <img src="logo/stone-garden-logo-light.png" alt="Stone Garden light logo on photo" />
           </div>
           <div class="logo-caption">
-            <h4>Circular Botanical Seal (Avatar &amp; Stamp)</h4>
-            <p>Purpose-built for Instagram, Facebook, and Pinterest avatars, favicons, and brochure wax-seal accents.</p>
+            <h4>Light Logo on Photography</h4>
+            <p>The light logo over darkened photography, for ads, banners, and brochure covers.</p>
+          </div>
+        </div>
+        <div class="logo-tile">
+          <div class="logo-stage black">
+            <img src="logo/original-logo.png" alt="Stone Garden original logo from stonegardenweddings.com" />
+          </div>
+          <div class="logo-caption">
+            <h4>Original Logo from stonegardenweddings.com</h4>
+            <p>The source artwork used across this showcase: hand-lettered SG, leafy vine, bold STONE GARDEN wordmark, and WEDDING VENUE + FLOWER FARM.</p>
           </div>
         </div>
       </div>
-
 </div>
-
 </body>
 </html>
 </script>
@@ -2610,10 +2622,10 @@
         <h2>Keep the Botanical SG Mark Consistent Everywhere.</h2>
       </div>
       <div class="grid-4">
-        <div class="panel tint"><h3>Clear Space</h3><p>Keep clear space equal to the height of the SG monogram ring on every side of each lockup.</p></div>
-        <div class="panel tint"><h3>Minimum Size</h3><p>Primary lockup no smaller than 140px wide on screen. Use the circular Botanical Seal for avatars and favicons.</p></div>
-        <div class="panel tint"><h3>Right Ground</h3><p>Dark lockups on Riverstone Linen or Alabaster Petal. Reversed light lockups on Deep River Pine or darkened photography.</p></div>
-        <div class="panel tint"><h3>Never</h3><p>Never stretch, recolor, add script lettering, or place the mark over a busy part of a photo.</p></div>
+        <div class="panel tint"><h3>Clear Space</h3><p>Keep clear space equal to the height of the STONE GARDEN wordmark on every side of the logo.</p></div>
+        <div class="panel tint"><h3>Minimum Size</h3><p>Give the full stacked logo as much height as compact headers allow. Use the SG with leafy vine from the original logo for avatars and favicons.</p></div>
+        <div class="panel tint"><h3>Right Ground</h3><p>Dark logo on Riverstone Linen or Alabaster Petal. Light logo on Deep River Pine or darkened photography.</p></div>
+        <div class="panel tint"><h3>Never</h3><p>Never stretch, rearrange, redraw, or retype the logo, change its approved light and dark colors, or place it over a busy part of a photo.</p></div>
       </div>
 
 <div class="sub-head"></div>
@@ -2623,7 +2635,7 @@
           <h2>Editorial New England Warmth. Zero Script Fonts.</h2>
         </div>
         <p class="slide-sub">
-          Every heading pairs architectural calm with human readability. No cursive script fonts, no thin unreadable hairlines, and no micro-text below 14px.
+          Every heading pairs architectural calm with human readability. No cursive script fonts outside the original logo artwork, no thin unreadable hairlines, and no micro-text below 14px.
         </p>
       </div>
 
@@ -3439,6 +3451,13 @@
     .table-scroll { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
     @media (max-width: 640px) { .data-table { min-width: 560px; } }
 </style>
+<style>
+    .bro-cover-in img.lg { max-width: 180px; }
+    .folder img { width: 38%; }
+    .sign img { width: 34%; }
+    .menu-card img { width: 86%; }
+    @media (max-width: 520px) { .sign .dir { font-size: 12px; } }
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -3447,7 +3466,7 @@
           <div class="slide-kicker">03 &middot; Print, Brochure &amp; Lead Capture</div>
           <h1>Print, Brochure &amp; Venue Touchpoint Mockups.</h1>
         </div>
-        <p class="slide-sub">The Stone Garden Wedding Brochure stays the centerpiece. Every printed piece uses the botanical SG vector lockups, the Riverfront &amp; Glasshouse palette, and real Stone Garden wedding photography, with pricing kept inside the brochure.</p>
+        <p class="slide-sub">The Stone Garden Wedding Brochure stays the centerpiece. Every printed piece uses Stone Garden's original logo, the Riverfront &amp; Glasshouse palette, and real Stone Garden wedding photography, with pricing kept inside the brochure.</p>
       </div>
 
       <div class="print-stage">
@@ -3457,7 +3476,7 @@
               <img class="bg" src="photos/05-riverfront-ceremony-arbor.jpg" alt="Stone Garden riverfront ceremony arbor" />
               <div class="ov"></div>
               <div class="bro-cover-in">
-                <img class="lg" src="logo/sg-reversed-light.svg" alt="Stone Garden reversed light logo" />
+                <img class="lg" src="logo/stone-garden-logo-light.png" alt="Stone Garden light logo" />
                 <div>
                   <div class="bro-eyebrow">The Stone Garden Wedding Brochure</div>
                   <h2>Waterfront Weddings on the Connecticut River.</h2>
@@ -3492,16 +3511,16 @@
 
       <div class="touch-grid">
         <div class="touch">
-          <div class="touch-art" style="background:var(--moss);"><img class="bg" src="photos/16-tent-farm-tables.jpg" alt="Farm tables inside the Garden Tent" style="opacity:0.35;" /><div class="folder"><img src="logo/sg-reversed-light.svg" alt="Stone Garden logo on welcome folder" /></div></div>
-          <div class="cap"><h3>Booked Couple Welcome Folder</h3><p>Deep River Pine folder with the reversed SG lockup, holding the couple's timeline, vendor list, and planning notes.</p></div>
+          <div class="touch-art" style="background:var(--moss);"><img class="bg" src="photos/16-tent-farm-tables.jpg" alt="Farm tables inside the Garden Tent" style="opacity:0.35;" /><div class="folder"><img src="logo/stone-garden-logo-light.png" alt="Stone Garden logo on welcome folder" /></div></div>
+          <div class="cap"><h3>Booked Couple Welcome Folder</h3><p>Deep River Pine folder with the light Stone Garden logo, holding the couple's timeline, vendor list, and planning notes.</p></div>
         </div>
         <div class="touch">
-          <div class="touch-art" style="background:var(--pine);"><img class="bg" src="photos/08-aerial-riverfront-estate.jpg" alt="Aerial view of the Stone Garden riverfront estate" style="opacity:0.35;" /><div class="sign"><img src="logo/sg-horizontal-dark.svg" alt="Stone Garden horizontal logo on signage" /><div class="dir"><span>&larr; Garden Tent</span><span>River Lawn &rarr;</span></div><div class="dir"><span>&larr; Apple Orchard</span><span>Timber Bar &rarr;</span></div></div></div>
+          <div class="touch-art" style="background:var(--pine);"><img class="bg" src="photos/08-aerial-riverfront-estate.jpg" alt="Aerial view of the Stone Garden riverfront estate" style="opacity:0.35;" /><div class="sign"><img src="logo/stone-garden-logo-dark.png" alt="Stone Garden logo on signage" /><div class="dir"><span>&larr; Garden Tent</span><span>River Lawn &rarr;</span></div><div class="dir"><span>&larr; Apple Orchard</span><span>Timber Bar &rarr;</span></div></div></div>
           <div class="cap"><h3>Estate Entrance &amp; Directional Signage</h3><p>Riverstone Linen signage with Harvest Brass rules guiding guests between the Garden Tent, River Lawn, Apple Orchard, and Timber Bar.</p></div>
         </div>
         <div class="touch">
-          <div class="touch-art" style="background:var(--pine);"><img class="bg" src="photos/13-handcrafted-syrups-bar.jpg" alt="Handcrafted syrups at the Stone Garden bar" style="opacity:0.35;" /><div class="menu-card"><img src="logo/sg-seal-badge.svg" alt="Stone Garden botanical seal" /><div class="mt">Signature Cocktails</div><div class="ml">Stone Garden Mixology<br />Handcrafted Simple Syrups</div></div></div>
-          <div class="cap"><h3>Bar Menu &amp; Reception Stationery</h3><p>Matching botanical seal stationery for the Stone Garden Mixology bar menu, place cards, and day-of signage.</p></div>
+          <div class="touch-art" style="background:var(--pine);"><img class="bg" src="photos/13-handcrafted-syrups-bar.jpg" alt="Handcrafted syrups at the Stone Garden bar" style="opacity:0.35;" /><div class="menu-card"><img src="logo/stone-garden-mark-dark.png" alt="Stone Garden SG with leafy vine" /><div class="mt">Signature Cocktails</div><div class="ml">Stone Garden Mixology<br />Handcrafted Simple Syrups</div></div></div>
+          <div class="cap"><h3>Bar Menu &amp; Reception Stationery</h3><p>Matching stationery with the SG and leafy vine for the Stone Garden Mixology bar menu, place cards, and day-of signage.</p></div>
         </div>
       </div>
 
@@ -4450,6 +4469,10 @@
     .ad-meta button { white-space: nowrap; }
     .ad-meta { flex-direction: column; align-items: flex-start; gap: 6px; }
 </style>
+<style>
+    .ad-card > img.ad-logo { display: block; position: relative; z-index: 2; width: 112px; max-width: 42%; height: auto; flex-shrink: 0; }
+    @media (max-width: 760px) { .ad-card > img.ad-logo { width: 140px; } }
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -4477,7 +4500,7 @@
         <img class="bg" src="photos/06-couple-river-arbor.jpg" alt="Riverfront Romance ad photo" />
         <div class="ov"></div>
         <div class="safe-zone-guide"></div>
-        <img class="ad-logo" src="logo/sg-horizontal-light.svg" alt="Stone Garden" />
+        <img class="ad-logo" src="logo/stone-garden-logo-light.png" alt="Stone Garden" />
         <div>
           <span class="ad-stage">Just Engaged</span>
           <div class="ad-h">Just Engaged? Picture Your Vows on the Connecticut River.</div>
@@ -4493,7 +4516,7 @@
         <img class="bg" src="photos/04-waterfront-gazebo-lawn.jpg" alt="Riverfront Romance ad photo" />
         <div class="ov"></div>
         <div class="safe-zone-guide"></div>
-        <img class="ad-logo" src="logo/sg-horizontal-light.svg" alt="Stone Garden" />
+        <img class="ad-logo" src="logo/stone-garden-logo-light.png" alt="Stone Garden" />
         <div>
           <span class="ad-stage">Comparing Venues</span>
           <div class="ad-h">Comparing Southern NH Venues? See the Riverfront for Yourself.</div>
@@ -4509,7 +4532,7 @@
         <img class="bg" src="photos/07-twilight-river-gazebo.jpg" alt="Riverfront Romance ad photo" />
         <div class="ov"></div>
         <div class="safe-zone-guide"></div>
-        <img class="ad-logo" src="logo/sg-horizontal-light.svg" alt="Stone Garden" />
+        <img class="ad-logo" src="logo/stone-garden-logo-light.png" alt="Stone Garden" />
         <div>
           <span class="ad-stage">Ready for Pricing</span>
           <div class="ad-h">Want Riverfront Wedding Pricing and Open Dates?</div>
@@ -4526,7 +4549,7 @@
         <img class="bg" src="photos/01-garden-tent-exterior.jpg" alt="Weather-Proof Glass ad photo" />
         <div class="ov"></div>
         <div class="safe-zone-guide"></div>
-        <img class="ad-logo" src="logo/sg-horizontal-light.svg" alt="Stone Garden" />
+        <img class="ad-logo" src="logo/stone-garden-logo-light.png" alt="Stone Garden" />
         <div>
           <span class="ad-stage">Just Engaged</span>
           <div class="ad-h">Dreaming of a Garden Party Wedding? Rain or Shine.</div>
@@ -4542,7 +4565,7 @@
         <img class="bg" src="photos/03-garden-tent-interior.jpg" alt="Weather-Proof Glass ad photo" />
         <div class="ov"></div>
         <div class="safe-zone-guide"></div>
-        <img class="ad-logo" src="logo/sg-horizontal-light.svg" alt="Stone Garden" />
+        <img class="ad-logo" src="logo/stone-garden-logo-light.png" alt="Stone Garden" />
         <div>
           <span class="ad-stage">Comparing Venues</span>
           <div class="ad-h">Worried About Rain on Your Wedding Day?</div>
@@ -4558,7 +4581,7 @@
         <img class="bg" src="photos/14-floral-chandelier-tent.jpg" alt="Weather-Proof Glass ad photo" />
         <div class="ov"></div>
         <div class="safe-zone-guide"></div>
-        <img class="ad-logo" src="logo/sg-horizontal-light.svg" alt="Stone Garden" />
+        <img class="ad-logo" src="logo/stone-garden-logo-light.png" alt="Stone Garden" />
         <div>
           <span class="ad-stage">Ready for Pricing</span>
           <div class="ad-h">See Garden Tent Packages and What's Included.</div>
@@ -4575,7 +4598,7 @@
         <img class="bg" src="photos/15-farm-grown-florals-table.jpg" alt="Farm-Grown Details ad photo" />
         <div class="ov"></div>
         <div class="safe-zone-guide"></div>
-        <img class="ad-logo" src="logo/sg-horizontal-light.svg" alt="Stone Garden" />
+        <img class="ad-logo" src="logo/stone-garden-logo-light.png" alt="Stone Garden" />
         <div>
           <span class="ad-stage">Just Engaged</span>
           <div class="ad-h">Flowers Grown Steps From Your Aisle.</div>
@@ -4591,7 +4614,7 @@
         <img class="bg" src="photos/13-handcrafted-syrups-bar.jpg" alt="Farm-Grown Details ad photo" />
         <div class="ov"></div>
         <div class="safe-zone-guide"></div>
-        <img class="ad-logo" src="logo/sg-horizontal-light.svg" alt="Stone Garden" />
+        <img class="ad-logo" src="logo/stone-garden-logo-light.png" alt="Stone Garden" />
         <div>
           <span class="ad-stage">Comparing Venues</span>
           <div class="ad-h">In-House Florals, Planning, and Signature Mixology.</div>
@@ -4607,7 +4630,7 @@
         <img class="bg" src="photos/12-timber-bar-firepit.jpg" alt="Farm-Grown Details ad photo" />
         <div class="ov"></div>
         <div class="safe-zone-guide"></div>
-        <img class="ad-logo" src="logo/sg-horizontal-light.svg" alt="Stone Garden" />
+        <img class="ad-logo" src="logo/stone-garden-logo-light.png" alt="Stone Garden" />
         <div>
           <span class="ad-stage">Ready for Pricing</span>
           <div class="ad-h">Get Florals, Bar, and Venue Details in One Brochure.</div>
@@ -5364,6 +5387,21 @@
     @media (max-width: 900px) { .ban-grid { grid-template-columns: minmax(0,1fr); } .ban-grid .wide { grid-column: auto; } .banner .in { max-width: 90%; } }
     @media (max-width: 520px) { .b-email { aspect-ratio: 2 / 1; } .banner .in { padding: 16px; } }
 </style>
+<style>
+    .banner img.lg { width: 170px; height: auto; margin-bottom: 4px; }
+    .b-email .in { position: relative; }
+    .b-email img.lg { width: 150px; }
+    @media (max-width: 900px) {
+      .b-fb, .b-email { aspect-ratio: auto; min-height: 230px; }
+    }
+    @media (max-width: 520px) {
+      .banner { aspect-ratio: auto !important; min-height: 280px; }
+      .banner img.lg { width: 110px; }
+    }
+</style>
+<style>
+    @media (min-width: 521px) and (max-width: 900px) { .banner { aspect-ratio: auto; min-height: 260px; } }
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -5383,10 +5421,10 @@
         <h2>Cover Banners That Point Every Profile Visit to the Brochure</h2>
       </div>
       <div class="ban-grid">
-        <div class="wide"><div class="banner b-fb"><img class="bg" src="photos/02-garden-tent-golden-hour.jpg" alt="Garden Tent at golden hour" /><div class="ov"></div><div class="in"><img class="lg" src="logo/sg-horizontal-light.svg" alt="Stone Garden" /><h3>Waterfront Weddings on the Connecticut River.</h3><p>Glass Garden Tent &middot; Up to 200 Guests &middot; Westmoreland, NH</p><span class="cta">Request the Wedding Brochure</span></div></div><div class="ban-label">01 Facebook Cover (1640x624)</div></div>
-        <div><div class="banner b-gbp"><img class="bg" src="photos/04-waterfront-gazebo-lawn.jpg" alt="Waterfront gazebo and river lawn" /><div class="ov"></div><div class="in"><img class="lg" src="logo/sg-horizontal-light.svg" alt="Stone Garden" /><h3>Southern NH's Riverfront Wedding Venue &amp; Flower Farm</h3><p>1054 River Rd, Westmoreland, NH 03467</p><span class="cta">Get the Wedding Brochure</span></div></div><div class="ban-label">02 Google Business Profile Cover (16:9)</div></div>
-        <div><div class="banner b-pin"><img class="bg" src="photos/10-orchard-string-lights-night.jpg" alt="String-lit Apple Orchard lounge" /><div class="ov"></div><div class="in"><img class="lg" src="logo/sg-horizontal-light.svg" alt="Stone Garden" /><h3>Garden Tent, River Lawn &amp; Orchard Wedding Inspiration</h3><p>Farm-grown florals &middot; Stone Garden Mixology</p><span class="cta">Request the Wedding Brochure</span></div></div><div class="ban-label">03 Pinterest Profile Cover (16:9)</div></div>
-        <div class="wide"><div class="banner b-email"><img class="bg" src="photos/15-farm-grown-florals-table.jpg" alt="Farm-grown florals table setting" /><div class="ov"></div><div class="in"><img class="lg" src="logo/sg-horizontal-light.svg" alt="Stone Garden" /><h3>Your Stone Garden Wedding Brochure</h3><p>Venue packages, seasonal open dates, in-house florals, bar, and planning</p></div></div><div class="ban-label">04 Email &amp; Brochure Delivery Header (1200x360)</div></div>
+        <div class="wide"><div class="banner b-fb"><img class="bg" src="photos/02-garden-tent-golden-hour.jpg" alt="Garden Tent at golden hour" /><div class="ov"></div><div class="in"><img class="lg" src="logo/stone-garden-logo-light.png" alt="Stone Garden" /><h3>Waterfront Weddings on the Connecticut River.</h3><p>Glass Garden Tent &middot; Up to 200 Guests &middot; Westmoreland, NH</p><span class="cta">Request the Wedding Brochure</span></div></div><div class="ban-label">01 Facebook Cover (1640x624)</div></div>
+        <div><div class="banner b-gbp"><img class="bg" src="photos/04-waterfront-gazebo-lawn.jpg" alt="Waterfront gazebo and river lawn" /><div class="ov"></div><div class="in"><img class="lg" src="logo/stone-garden-logo-light.png" alt="Stone Garden" /><h3>Southern NH's Riverfront Wedding Venue &amp; Flower Farm</h3><p>1054 River Rd, Westmoreland, NH 03467</p><span class="cta">Get the Wedding Brochure</span></div></div><div class="ban-label">02 Google Business Profile Cover (16:9)</div></div>
+        <div><div class="banner b-pin"><img class="bg" src="photos/10-orchard-string-lights-night.jpg" alt="String-lit Apple Orchard lounge" /><div class="ov"></div><div class="in"><img class="lg" src="logo/stone-garden-logo-light.png" alt="Stone Garden" /><h3>Garden Tent, River Lawn &amp; Orchard Wedding Inspiration</h3><p>Farm-grown florals &middot; Stone Garden Mixology</p><span class="cta">Request the Wedding Brochure</span></div></div><div class="ban-label">03 Pinterest Profile Cover (16:9)</div></div>
+        <div class="wide"><div class="banner b-email"><img class="bg" src="photos/15-farm-grown-florals-table.jpg" alt="Farm-grown florals table setting" /><div class="ov"></div><div class="in"><img class="lg" src="logo/stone-garden-logo-light.png" alt="Stone Garden" /><h3>Your Stone Garden Wedding Brochure</h3><p>Venue packages, seasonal open dates, in-house florals, bar, and planning</p></div></div><div class="ban-label">04 Email &amp; Brochure Delivery Header (1200x360)</div></div>
       </div>
 
       <div class="sub-head">
@@ -5402,7 +5440,7 @@
             <span>Lead-Tuned Mockup</span>
           </div>
           <div class="ig-head">
-            <div class="sm-avatar"><img src="logo/sg-seal-badge.svg" alt="Stone Garden Instagram Avatar" /></div>
+            <div class="sm-avatar"><img src="logo/stone-garden-avatar.png" alt="Stone Garden Instagram Avatar" /></div>
             <div class="ig-stats">
               <div><strong>Riverfront</strong>Venue</div>
               <div><strong>200</strong>Max Guests</div>
@@ -5463,7 +5501,7 @@
           </div>
           <div class="fb-head">
             <div class="fb-row">
-              <div class="sm-avatar" style="width:62px; height:62px;"><img src="logo/sg-seal-badge.svg" alt="Stone Garden Facebook Avatar" /></div>
+              <div class="sm-avatar" style="width:62px; height:62px;"><img src="logo/stone-garden-avatar.png" alt="Stone Garden Facebook Avatar" /></div>
               <div>
                 <div style="font-weight:700; font-size:17px; color:var(--pine);">Stone Garden Weddings</div>
                 <div style="font-size:13px; color:var(--muted);">Waterfront Wedding Venue &amp; Flower Farm · Westmoreland, NH</div>
@@ -5495,7 +5533,7 @@
             <span>Lead-Tuned Mockup</span>
           </div>
           <div style="padding:20px; text-align:center;">
-            <div class="sm-avatar" style="margin:0 auto 10px;"><img src="logo/sg-seal-badge.svg" alt="Stone Garden Pinterest Avatar" /></div>
+            <div class="sm-avatar" style="margin:0 auto 10px;"><img src="logo/stone-garden-avatar.png" alt="Stone Garden Pinterest Avatar" /></div>
             <div style="font-weight:700; font-size:18px; color:var(--pine);">Stone Garden Weddings NH</div>
             <div style="font-size:14px; color:var(--muted); margin:4px 0 10px;">
               Southern NH waterfront wedding venue &amp; flower farm on the Connecticut River. Click any board to request our Wedding Brochure.
@@ -6268,7 +6306,7 @@
           <div class="ba-foot"><ul>
             <li>No brochure button above the fold; the hero is a photo slideshow with a headline only.</li>
             <li>Brochure path buried behind five equal homepage cards (About, Gallery, Blog, See Pricing, Book Now).</li>
-            <li>Raster PNG logo and a crowded 10-item navigation.</li>
+            <li>Crowded 10-item navigation with no prominent brochure button.</li>
             <li>Outbound links to the blog and social profiles pull couples off the page.</li>
           </ul></div>
         </div>
@@ -6279,7 +6317,7 @@
           <div class="ba-foot"><ul>
             <li>"Request Pricing Brochure" button in the header and a primary brochure CTA in the hero.</li>
             <li>Clear headline, location, and proof strip (Up to 200 Guests, Glass Garden Tent, In-House Farm Florals).</li>
-            <li>Vector SG lockup, simple navigation, and four named spaces with matched photos.</li>
+            <li>The same Stone Garden logo in a dark version, simple navigation, and four named spaces with matched photos.</li>
             <li>Brochure form inline on the homepage with a required phone number and zero outbound exits.</li>
           </ul></div>
         </div>
@@ -6297,7 +6335,7 @@
           <tr><td><strong>Swapped /packages &amp; /services</strong></td><td class="bad">/packages loads the About Us page, while /services holds the brochure download form.</td><td class="good">Clean URLs with 301 redirects to a dedicated /brochure page, so every link lands where couples expect.</td></tr>
           <tr><td><strong>Leaked public pricing</strong></td><td class="bad">/planning-services and /floral-services list dollar rates publicly, so price shoppers can leave without opting in.</td><td class="good">Pricing moves inside the Wedding Brochure, so every price-curious couple becomes a lead.</td></tr>
           <tr><td><strong>Phone capture</strong></td><td class="bad">Contact paths are spread across Inquire, Book Now, and the brochure page.</td><td class="good">One 6-field brochure form with a required Phone Number for instant text and call follow-up.</td></tr>
-          <tr><td><strong>Logo integrity</strong></td><td class="bad">White-only raster PNG header logo that cannot scale cleanly.</td><td class="good">5 crisp botanical SG vector lockups for headers, footers, print, and social avatars.</td></tr>
+          <tr><td><strong>Logo integrity</strong></td><td>White Stone Garden logo on dark or photographic backgrounds.</td><td class="good">The same Stone Garden logo in light and dark versions for headers, footers, print, and social avatars.</td></tr>
           <tr><td><strong>Existing sales process</strong></td><td>Brochure request, then Kristen and Frank's follow-up and private tour.</td><td class="good">Preserved exactly. No new steps are added after the brochure request.</td></tr>
         </tbody>
       </table>
@@ -7013,7 +7051,7 @@
           <h1>4-Phase Rollout Built for Squarespace 7.1.</h1>
         </div>
         <p class="slide-sub">
-          Zero platform migration required. Every design upgrade, SVG lockup, and WBS brochure embed deploys directly inside Stone Garden's existing Squarespace 7.1 Fluid Engine site.
+          Zero platform migration required. Every design upgrade and WBS brochure embed deploys directly inside Stone Garden's existing Squarespace 7.1 Fluid Engine site.
         </p>
       </div>
 
@@ -7024,7 +7062,7 @@
           <ul class="clean-list">
             <li>Delete the broken Squarespace Newsletter Block from the homepage and /planning-services immediately.</li>
             <li>Remove "Powered by Squarespace" from the global footer.</li>
-            <li>Replace the holiday-collage PNG header logo with the clean vector SVG / transparent PNG lockup.</li>
+            <li>Keep Stone Garden's existing header logo, using the light transparent PNG on dark backgrounds and the dark transparent PNG on light backgrounds.</li>
             <li>Fix URL and nav confusion (/packages vs /about, /services vs /brochure) with clean 301 redirects.</li>
             <li>Gate public floral and planning pricing behind the WBS brochure form so window shoppers opt in.</li>
           </ul>
@@ -7043,7 +7081,7 @@
           <div class="slide-kicker">Phase 3 · Days 11 to 14</div>
           <h3>Launch Lead-Tuned Social Profiles</h3>
           <ul class="clean-list">
-            <li>Update Instagram (@stonegardennh), Facebook (/stonegardenweddings), and Pinterest (@stonegardenweddingsnh) with the circular SG Botanical Seal avatar.</li>
+            <li>Update Instagram (@stonegardennh), Facebook (/stonegardenweddings), and Pinterest (@stonegardenweddingsnh) with the circular avatar featuring the SG and leafy vine from their existing logo.</li>
             <li>Replace generic bio links with a single dedicated brochure link (stonegardenweddings.com/brochure) tagged with UTM parameters.</li>
             <li>Install the 5 Instagram Story Highlights (Garden Tent, Waterfront, Florals, Mixology, Brochure) and Facebook pinned brochure post.</li>
           </ul>
